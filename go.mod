@@ -4,5 +4,5 @@ go 1.12
 
 require (
 	github.com/antongulenko/golib v0.0.21
-	github.com/sirupsen/logrus v1.4.2
+	github.com/sirupsen/logrus v1.8.3
 )
